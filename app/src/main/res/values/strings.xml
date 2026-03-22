@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Practice 3</string>
+    <string name="categories_title">Категории чая</string>
+    <string name="black_tea">Чёрный чай</string>
+    <string name="green_tea">Зелёный чай</string>
+    <string name="herbal_tea">Травяной чай</string>
+    <string name="add">Добавить</string>
+    <string name="remove_selected">Удалить выбранное</string>
+    <string name="hint_enter_name">Введите название</string>
+    <string name="no_editable">Список только для просмотра</string>
+    <string name="recycler_title">RecyclerView</string>
+    <string name="scroll_title">ScrollView</string>
+    <string name="spinner_title">Spinner</string>
+    <string name="select_tea">Выберите сорт:</string>
+    <string name="selected">Выбрано: </string>
+
+    <!-- Массивы для категорий и товаров -->
+    <string-array name="tea_categories">
+        <item>@string/black_tea</item>
+        <item>@string/green_tea</item>
+        <item>@string/herbal_tea</item>
+    </string-array>
+
+    <string-array name="black_tea_types">
+        <item>Ассам</item>
+        <item>Дарджилинг</item>
+        <item>Эрл Грей</item>
+        <item>Лапсанг Сушонг</item>
+    </string-array>
+
+    <string-array name="green_tea_types">
+        <item>Сенча</item>
+        <item>Ганпаудер</item>
+        <item>Лунцзин</item>
+        <item>Матча</item>
+    </string-array>
+
+    <string-array name="herbal_tea_types">
+        <item>Ромашка</item>
+        <item>Мята</item>
+        <item>Липа</item>
+        <item>Имбирь с лимоном</item>
+    </string-array>
+</resources>

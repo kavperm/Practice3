@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/scroll_title"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Добавляем много текстовых блоков, чтобы была прокрутка -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Чай – напиток, получаемый варкой, завариванием или настаиванием листа чайного куста..."
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="История чая насчитывает несколько тысячелетий. По легенде, чай был открыт китайским императором Шэнь-нуном около 2737 года до н. э."
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Чай – напиток, получаемый варкой, завариванием или настаиванием листа чайного куста..."
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="История чая насчитывает несколько тысячелетий. По легенде, чай был открыт китайским императором Шэнь-нуном около 2737 года до н. э."
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Чай – напиток, получаемый варкой, завариванием или настаиванием листа чайного куста..."
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="История чая насчитывает несколько тысячелетий. По легенде, чай был открыт китайским императором Шэнь-нуном около 2737 года до н. э."
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Повторите много раз для проверки прокрутки -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Зелёный чай подвергается минимальной ферментации. Он сохраняет большую часть полезных веществ."
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Чёрный чай полностью ферментирован, имеет насыщенный вкус и аромат."
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Зелёный чай подвергается минимальной ферментации. Он сохраняет большую часть полезных веществ."
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Чёрный чай полностью ферментирован, имеет насыщенный вкус и аромат."
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Зелёный чай подвергается минимальной ферментации. Он сохраняет большую часть полезных веществ."
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Чёрный чай полностью ферментирован, имеет насыщенный вкус и аромат."
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Травяные чаи – это настои из различных трав, цветов и ягод, не содержащие кофеина.Травяные чаи – это настои из различных трав, цветов и ягод, не содержащие кофеина.Травяные чаи – это настои из различных трав, цветов и ягод, не содержащие кофеина."
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Травяные чаи – это настои из различных трав, цветов и ягод, не содержащие кофеина.Травяные чаи – это настои из различных трав, цветов и ягод, не содержащие кофеина.Травяные чаи – это настои из различных трав, цветов и ягод, не содержащие кофеина."
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Травяные чаи – это настои из различных трав, цветов и ягод, не содержащие кофеина.Травяные чаи – это настои из различных трав, цветов и ягод, не содержащие кофеина.Травяные чаи – это настои из различных трав, цветов и ягод, не содержащие кофеина."
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- ... добавьте ещё 10–15 таких же блоков ... -->
+
+        <EditText
+            android:id="@+id/editTextBottom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Введите свой отзыв о чае"
+            android:minHeight="100dp"
+            android:gravity="top"
+            android:padding="12dp"
+            android:layout_marginTop="16dp"/>
+
+    </LinearLayout>
+</ScrollView>
